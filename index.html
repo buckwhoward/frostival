@@ -30,6 +30,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css?v=21">
+<style id="tg-sale">
+/* Thanksgiving sale, opening weekend Nov 28-29, 2026. Remove after Sunday. */
+.sale-bar.tg{background:var(--night);border-bottom:2px solid var(--frost);gap:.75em}
+.sale-bar.tg .tg-hl{color:var(--gold);font-weight:800}
+.sale-bar.tg code{font:inherit;font-weight:800;color:var(--frost);letter-spacing:.04em}
+@media (max-width:600px){.sale-bar.tg{font-size:.84rem;gap:.55em}.sale-bar.tg .tg-x,.sale-bar.tg .tg-ar{display:none}}
+@media (max-width:360px){.sale-bar.tg .tg-cw{display:none}}
+.tg-callout{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:0 auto 34px;max-width:1200px;background:var(--red);color:#fff;padding:14px 20px;border-radius:16px;border-bottom:4px solid var(--gold);font-weight:600;text-align:center}
+.tg-callout strong{font-family:var(--display);font-weight:800;font-size:1.1rem}
+.tg-callout button{font:800 .95rem var(--display);letter-spacing:.05em;background:#fff;color:var(--red);border:2px dashed var(--red);outline:2px solid #fff;border-radius:8px;padding:5px 12px;cursor:pointer}
+.tg-callout button.ok{background:var(--gold);color:var(--night)}
+.tg-callout a{color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+</style>
+
 <link rel="preload" as="image" href="assets/video/hero-poster.jpg?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Event","name":"Frostival 2026","startDate":"2026-11-28","endDate":"2026-12-27","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
@@ -45,7 +59,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<a class="sale-bar" href="https://tix.frostivaltexas.com/"><strong>Tickets now on sale</strong><span class="sb-dates"> &middot; Nov 28 &ndash; Dec 27</span><span class="sb-go">Get tickets <span aria-hidden="true">&rarr;</span></span></a>
+<a class="sale-bar tg" href="https://tix.frostivaltexas.com/"><span class="tg-hl">15% off this weekend</span><span class="tg-x">Adult + Child, Nov 28&ndash;29.</span><span><span class="tg-cw">Code </span><code>GIVETHANKS15</code></span><span class="tg-ar" aria-hidden="true">&rarr;</span></a>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -221,6 +235,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h2>Grab your spot.</h2>
         <p class="lede">Every ticket includes the trail, the show, the slide and a free visit with Santa. Prices change by night and go up as nights fill, so early birds get the best deal.</p>
       </div>
+      <div class="tg-callout reveal"><strong>Thanksgiving weekend: 15% off</strong><span>Adult and Child tickets for Sat Nov 28 and Sun Nov 29.</span><button type="button" data-code="GIVETHANKS15">GIVETHANKS15</button><a href="https://tix.frostivaltexas.com/">Get tickets &rarr;</a></div>
+      <script>document.currentScript.previousElementSibling.querySelector('button').onclick=function(){var b=this;try{navigator.clipboard.writeText(b.dataset.code)}catch(e){}b.textContent='Copied!';b.classList.add('ok');setTimeout(function(){b.textContent=b.dataset.code;b.classList.remove('ok')},1600)}</script>
       <div class="price-grid">
         <article class="price reveal">
           <span class="ribbon">3 &amp; under free</span>
