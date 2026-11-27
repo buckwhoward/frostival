@@ -276,3 +276,5 @@
 .ns.big .tx{align-self:center;padding:30px}
 .ns.big h3{font-size:2.4rem}
 @media (max-width:640px){.ns.big{grid-template-columns:1fr}.ns.big .im{min-height:0;aspect-ratio:4/3}.ns.big .tx{padding:22px}}
+.tiles.five{grid-template-columns:repeat(5,1fr)}
+@media (max-width:980px){.tiles.five{grid-template-columns:1fr 1fr}}

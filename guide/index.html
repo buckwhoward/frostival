@@ -31,6 +31,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/site.css?v=21">
 <link rel="stylesheet" href="../assets/css/v26.css?v=1">
+<link rel="stylesheet" href="../assets/frames/frames.css?v=1">
 
 </head>
 <body class="has-bar">
@@ -224,9 +225,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="wrap">
       <div class="framer">
-        <div class="reveal"><span class="eyebrow">New this year</span><h2 style="margin-top:12px;font-size:clamp(2.6rem,5.6vw,4.4rem);font-variation-settings:var(--d75)">Frame your <span class="hl">night.</span></h2><p class="lede" style="margin-top:16px">Pick your favorite shots from your phone, wrap them in a Frostival frame and post them before the car warms up.</p>
-          <ol><li><b>1</b>Choose photos from your phone</li><li><b>2</b>Pick a frame</li><li><b>3</b>Save it and share it. Tag @frostivaltexas</li></ol>
-          <div class="ctas"><a class="btn" href="https://photos.frostivaltexas.com">Frame my photos</a></div>
+        <div class="reveal" id="frame"><span class="eyebrow">New this year</span><h2 style="margin-top:12px;font-size:clamp(2.6rem,5.6vw,4.4rem);font-variation-settings:var(--d75)">Frame your <span class="hl">night.</span></h2><p class="lede" style="margin-top:16px">Pick your favorite shots from your phone, wrap them in a Frostival frame and post them before the car warms up.</p>
+          <ol><li><b>1</b>Choose photos from your phone</li><li><b>2</b>Pick a frame and a size: Post, Story or Wide</li><li><b>3</b>Save it or share it. Tag @frostivaltexas</li></ol>
+          <div class="ctas"><label class="btn own-pick">Frame my photos<input type="file" accept="image/*" multiple data-own-photo hidden></label></div>
+          <p class="own-note">Your photos stay on your phone. Nothing is uploaded.</p>
         </div>
         <div class="phone reveal"><div class="fr"><img class="p" src="../assets/img/26/3392-s.webp" alt="A family inside the giant ornament, in a Frostival frame"><div class="fb"><img src="../assets/brand/logo/frostival-wordmark-red.svg" alt="Frostival"><span>Arlington, TX<br>2026</span></div></div></div>
       </div>
@@ -314,6 +316,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </form>
 </dialog>
+
+
+<dialog class="lb" id="lb" aria-label="Frame your photo" data-year="2026">
+  <div class="lb__stage"><img id="lbImg" alt=""><p class="lb__busy" id="lbBusy" hidden>Adding the frame…</p></div>
+  <div class="lb__panel">
+    <div class="formats" role="tablist" aria-label="Size">
+      <button type="button" role="tab" aria-selected="true" data-format="post">Post</button>
+      <button type="button" role="tab" aria-selected="false" data-format="story">Story</button>
+      <button type="button" role="tab" aria-selected="false" data-format="wide">Wide</button>
+    </div>
+    <div class="frames" role="radiogroup" aria-label="Frame" id="frames"></div>
+    <div class="lb__bar">
+      <button type="button" class="lb__btn" id="lbPrev" aria-label="Previous photo">‹</button>
+      <button type="button" class="pill" id="lbShare">Share to Instagram</button>
+      <button type="button" class="pill pill--ghost" id="lbSave">Save</button>
+      <button type="button" class="lb__btn" id="lbNext" aria-label="Next photo">›</button>
+    </div>
+    <label class="lb__add">Add more photos<input type="file" accept="image/*" multiple data-own-photo hidden></label>
+    <p class="lb__toast" id="lbToast" role="status" hidden></p>
+  </div>
+  <button type="button" class="lb__close" id="lbClose" aria-label="Close">×</button>
+</dialog>
+<script src="../assets/frames/frames.js?v=1" defer></script>
 
 <div class="mobile-cta" id="mcta"><a class="btn" href="https://tix.frostivaltexas.com/">Get tickets · Nov 28 – Dec 27</a></div>
 
