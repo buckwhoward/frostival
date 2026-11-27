@@ -1,6 +1,6 @@
 /* Frostival 2026 redesign: sections added on top of site.css (Brand Book v3, 25 Nov 2026) */
-:root{--d75:"wdth" 75}
-.d{font-family:var(--display);font-weight:800;font-variation-settings:var(--d75);letter-spacing:-.03em;line-height:.9;margin:0;text-wrap:balance}
+:root{--d75:"wdth" 82}
+.d{font-family:var(--display);font-weight:800;font-variation-settings:var(--d75);letter-spacing:-.01em;line-height:.9;margin:0;text-wrap:balance}
 .hl{color:var(--gold)} .light .hl,.cream .hl{color:var(--red)}
 .hb{display:inline-block;background:var(--gold);color:var(--night);padding:0 .12em .04em;transform:rotate(-1.5deg)}
 .cream{background:var(--cream);color:var(--night)} .cream .lede{color:#4D5A6B}
@@ -40,7 +40,7 @@
 .step .n{position:absolute;top:18px;left:18px;font:800 1rem var(--display);background:var(--cream);color:var(--night);border-radius:99px;padding:.35em .8em;display:flex;gap:.4em;align-items:center}
 .step .n::before{content:counter(step);display:grid;place-items:center;width:1.5em;height:1.5em;border-radius:50%;background:var(--red);color:var(--cream);font-size:.82em}
 .step .tx{padding:26px}
-.step h3{font-size:2.05rem;font-variation-settings:var(--d75);letter-spacing:-.025em}
+.step h3{font-size:2.05rem;font-variation-settings:var(--d75);letter-spacing:-.01em}
 .step p{margin:10px 0 0;color:#DCE5F0;font-size:1rem}
 .step .tag{display:inline-block;margin-bottom:12px;background:var(--gold);color:var(--night);font-weight:800;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;padding:.35em .7em;border-radius:6px}
 .step.drive{outline:3px solid var(--gold);outline-offset:-3px}
@@ -58,7 +58,7 @@
 .star .fill{z-index:-2;transition:transform .6s ease}
 .star:hover .fill{transform:scale(1.04)}
 .star .lab{font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.star h3{font-size:clamp(2rem,2.7vw,2.6rem);font-variation-settings:var(--d75);margin:10px 0 12px;letter-spacing:-.03em}
+.star h3{font-size:clamp(2rem,2.7vw,2.6rem);font-variation-settings:var(--d75);margin:10px 0 12px;letter-spacing:-.01em}
 .star p{margin:0;color:#DCE5F0}
 .star .wink{display:block;margin-top:14px;font-weight:700;color:var(--cream)}
 .star .stk{top:22px;right:18px}
@@ -66,7 +66,7 @@
 /* ---------- Drive-through feature ---------- */
 .dtf{position:relative;overflow:hidden;background:#07101D}
 .dtf-g{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,70px);align-items:center}
-.dtf h2{font-size:clamp(2.8rem,6.4vw,5.4rem);font-variation-settings:var(--d75);letter-spacing:-.03em}
+.dtf h2{font-size:clamp(2.8rem,6.4vw,5.4rem);font-variation-settings:var(--d75);letter-spacing:-.01em}
 .dtf .lede{margin:20px 0 26px}
 .order{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:10px;counter-reset:o}
 .order li{counter-increment:o;display:flex;gap:14px;align-items:center;font-weight:700;font-size:1.1rem}
@@ -94,7 +94,7 @@
 @keyframes wallup{from{transform:translateY(0)}to{transform:translateY(-34%)}}
 .wall::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(56% 58% at 50% 50%,rgba(11,22,38,.9),rgba(11,22,38,.35))}
 .wall .cd{text-align:center;padding:40px 20px;max-width:780px}
-.wall h2{font-size:clamp(3rem,8vw,6.6rem);font-variation-settings:var(--d75);letter-spacing:-.035em}
+.wall h2{font-size:clamp(3rem,8vw,6.6rem);font-variation-settings:var(--d75);letter-spacing:-.012em}
 .wall p{font-size:1.2rem;font-weight:600;max-width:44ch;margin:18px auto 26px;color:var(--cream);text-shadow:0 2px 16px #000}
 .wall .ctas{justify-content:center}
 @media (prefers-reduced-motion:reduce){.wall .col{animation:none}}
@@ -105,7 +105,7 @@
 .ex-tabs button.on{background:var(--night);color:var(--cream)}
 .ex{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;background:var(--night);color:var(--cream);min-height:480px}
 .ex-q{padding:clamp(28px,4vw,60px);display:grid;align-content:center;gap:22px}
-.ex-q p{margin:0;font:800 clamp(1.6rem,2.8vw,2.6rem)/1.1 var(--display);font-variation-settings:var(--d75);letter-spacing:-.02em}
+.ex-q p{margin:0;font:800 clamp(1.6rem,2.8vw,2.6rem)/1.1 var(--display);font-variation-settings:var(--d75);letter-spacing:-.008em}
 .ex-q .who{font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
 .ex-q .btn{justify-self:start}
 .ex-im{position:relative;min-height:320px}
@@ -122,7 +122,7 @@
 .closer{position:relative;border-radius:34px;overflow:hidden;isolation:isolate;padding:clamp(48px,8vw,110px) clamp(24px,6vw,90px);min-height:520px;display:flex;flex-direction:column;justify-content:flex-end}
 .closer::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,22,38,.92),rgba(11,22,38,.25) 75%)}
 .closer .fill{z-index:-2}
-.closer h2{font-size:clamp(3rem,7.4vw,6.4rem);font-variation-settings:var(--d75);letter-spacing:-.035em;max-width:9ch}
+.closer h2{font-size:clamp(3rem,7.4vw,6.4rem);font-variation-settings:var(--d75);letter-spacing:-.012em;max-width:9ch}
 .closer .ctas{margin-top:28px}
 .closer .sig{margin-top:30px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-weight:600}
 .closer .sig img{width:120px}
@@ -131,7 +131,7 @@
 .ghero{position:relative;min-height:78svh;display:flex;align-items:flex-end;isolation:isolate;padding:170px 0 70px;overflow:hidden}
 .ghero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,22,38,.55),rgba(11,22,38,.25) 40%,rgba(11,22,38,.95))}
 .ghero .fill{z-index:-2}
-.ghero h1{font-size:clamp(3.4rem,10vw,8.4rem);font-variation-settings:var(--d75);letter-spacing:-.04em;line-height:.86;max-width:11ch}
+.ghero h1{font-size:clamp(3.4rem,10vw,8.4rem);font-variation-settings:var(--d75);letter-spacing:-.012em;line-height:.92;max-width:11ch}
 .ghero .lede{color:var(--cream);margin:22px 0 0;font-weight:500}
 .jump{position:sticky;top:calc(var(--bar-h,0px) + 74px);z-index:40;background:rgba(11,22,38,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-block:1px solid rgba(255,255,255,.08)}
 .jump .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-block:10px}
@@ -158,7 +158,7 @@
 .att-m{position:relative;aspect-ratio:4/3;border-radius:26px;overflow:hidden;background:var(--night-2)}
 .att-m.tall{aspect-ratio:4/4.4}
 .att .lab{font-weight:700;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-.att h3{font-size:clamp(2.2rem,4.4vw,3.6rem);font-variation-settings:var(--d75);letter-spacing:-.03em;margin:10px 0 14px}
+.att h3{font-size:clamp(2.2rem,4.4vw,3.6rem);font-variation-settings:var(--d75);letter-spacing:-.01em;margin:10px 0 14px}
 .att p{margin:0 0 12px;color:#C9D4E3;font-size:1.08rem;max-width:52ch}
 .att .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .chip{display:inline-flex;align-items:center;gap:.4em;font-weight:700;font-size:.82rem;padding:.45em .85em;border-radius:99px;background:rgba(255,255,255,.08);color:var(--cream)}
@@ -342,7 +342,7 @@
 .nl-b:hover,.nl-b.on{opacity:1}
 .nl-n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 1rem var(--display);border:1.5px solid rgba(255,255,255,.4)}
 .nl-b.on .nl-n{background:var(--red);border-color:var(--red)}
-.nl-t b{display:block;font:800 clamp(1.4rem,2.2vw,1.9rem)/1.1 var(--display);font-variation-settings:var(--d75);letter-spacing:-.02em;padding-top:2px}
+.nl-t b{display:block;font:800 clamp(1.4rem,2.2vw,1.9rem)/1.1 var(--display);font-variation-settings:var(--d75);letter-spacing:-.008em;padding-top:2px}
 .nl-d{display:none;margin-top:8px;color:#C9D4E3;font-size:1rem;max-width:42ch}
 .nl-b.on .nl-d{display:block}
 .nl-photo{position:relative;border-radius:28px;overflow:hidden;min-height:560px;background:var(--night-2)}
