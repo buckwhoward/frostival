@@ -316,3 +316,17 @@
 .redband .mailbox{color:var(--night)}
 .redband .mailbox .eyebrow,.redband .mailbox .hl{color:var(--red)}
 .redband .santa-stack .b{border-color:var(--cream)}
+
+/* Date night (W02) and slide faces (G06), from the maybe board */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,60px);align-items:center}
+.collage{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:1fr 1fr;gap:12px;height:560px}
+.collage > div{position:relative;border-radius:22px;overflow:hidden}
+.collage > div:first-child{grid-row:span 2}
+.dlist{list-style:none;padding:0;margin:22px 0 28px;display:grid;gap:10px}
+.dlist li{display:flex;gap:12px;align-items:center;font-weight:700;font-size:1.08rem}
+.dlist li::before{content:"";width:12px;height:12px;flex:none;background:var(--gold);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+.faces{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.faces div{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:6px solid var(--cream)}
+.faces div:nth-child(1){transform:rotate(-3deg)}.faces div:nth-child(3){transform:rotate(3deg)}
+.closer .lede{color:var(--cream);margin:16px 0 0;max-width:40ch}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}.collage{height:420px}.faces{grid-template-columns:1fr 1fr}.faces div:nth-child(3){display:none}}
