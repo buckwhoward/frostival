@@ -349,3 +349,7 @@
 .nl-photo img{opacity:0;transition:opacity .45s}
 .nl-photo img.on{opacity:1}
 @media (max-width:900px){.nl{grid-template-columns:1fr}.nl-photo{order:-1;min-height:0;aspect-ratio:4/3}.nl-b{padding:13px 2px}}
+
+.tile .tag.new{background:var(--gold);color:var(--night)}
+.tile h3{font-variation-settings:var(--d75)}
+#night .bento{grid-auto-rows:minmax(250px,auto)}
