@@ -278,3 +278,41 @@
 @media (max-width:640px){.ns.big{grid-template-columns:1fr}.ns.big .im{min-height:0;aspect-ratio:4/3}.ns.big .tx{padding:22px}}
 .tiles.five{grid-template-columns:repeat(5,1fr)}
 @media (max-width:980px){.tiles.five{grid-template-columns:1fr 1fr}}
+
+/* ---------- Color balance (27 Nov): Midnight + Cream base, Red as the punch, less blue ---------- */
+.sale-bar{background:var(--red)}
+.sale-bar .sb-go{color:var(--red)}
+.cal .d.open,.cal .d.open:not(.first){background:var(--red);color:#fff}
+.legend i.l-open{background:var(--red)}
+.film-cap span::before{background:var(--gold)}
+.order li::before{background:var(--red);color:var(--cream)}
+.order li:first-child::before{background:var(--gold);color:var(--night)}
+.redband{background:var(--red);color:var(--cream)}
+.redband .eyebrow,.redband .hl{color:var(--gold)}
+.redband .lede{color:#FFE1D8}
+.redband .star::after{background:linear-gradient(180deg,rgba(11,22,38,0) 25%,rgba(11,22,38,.88) 82%)}
+.cream .kstrip div{background:#fff}
+.cream .kstrip span{color:var(--red)}
+.cream .kstrip p{color:#4D5A6B}
+.cream .more{color:var(--red)}
+/* guide */
+.redband .ns{background:var(--cream);color:var(--night)}
+.redband .ns small{color:var(--red)}
+.redband .ns p{color:#4D5A6B}
+.redband .ns .more{color:var(--red)}
+.cream .att{border-top-color:rgba(11,22,38,.12)}
+.cream .att .lab{color:var(--red)}
+.cream .att p{color:#3E4A5A}
+.cream .chip{background:rgba(11,22,38,.07);color:var(--night)}
+.cream .chip.inc{background:rgba(226,51,43,.1);color:var(--red-deep)}
+.cream .chip.buy{background:rgba(255,201,74,.35);color:#6B4A00}
+.cream .chip.vip{background:var(--gold);color:var(--night)}
+.cream .tl{background:#fff;color:var(--night)}
+.cream .tl p{color:#4D5A6B}
+.cream .att-m,.cream .tl .im{background:#E9DCC6}
+.redband .santa-facts li{background:rgba(255,246,232,.12)}
+.redband .santa-facts span{color:#FFE1D8}
+.redband .santa-facts i{background:var(--gold);color:var(--night)}
+.redband .mailbox{color:var(--night)}
+.redband .mailbox .eyebrow,.redband .mailbox .hl{color:var(--red)}
+.redband .santa-stack .b{border-color:var(--cream)}
