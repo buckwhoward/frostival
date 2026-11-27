@@ -330,3 +330,4 @@
 .faces div:nth-child(1){transform:rotate(-3deg)}.faces div:nth-child(3){transform:rotate(3deg)}
 .closer .lede{color:var(--cream);margin:16px 0 0;max-width:40ch}
 @media (max-width:900px){.two-col{grid-template-columns:1fr}.collage{height:420px}.faces{grid-template-columns:1fr 1fr}.faces div:nth-child(3){display:none}}
+.closer{color:var(--cream)} .closer .hl{color:var(--gold)} .closer .eyebrow{color:var(--gold)}
