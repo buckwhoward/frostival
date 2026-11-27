@@ -332,3 +332,20 @@
 @media (max-width:900px){.two-col{grid-template-columns:1fr}.collage{height:420px}.faces{grid-template-columns:1fr 1fr}.faces div:nth-child(3){display:none}}
 .closer{color:var(--cream)} .closer .hl{color:var(--gold)} .closer .eyebrow{color:var(--gold)}
 .film.on > img{display:none}
+
+/* Your night, in order: one photo at a time, a quiet numbered list */
+.nl{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:stretch}
+.nl-list{list-style:none;margin:0;padding:0;display:grid;align-content:center}
+.nl-list li{border-top:1px solid rgba(255,255,255,.12)}
+.nl-list li:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+.nl-b{width:100%;display:flex;gap:16px;align-items:flex-start;text-align:left;background:none;border:0;color:var(--cream);padding:16px 4px;cursor:pointer;font:inherit;opacity:.62;transition:opacity .2s}
+.nl-b:hover,.nl-b.on{opacity:1}
+.nl-n{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 1rem var(--display);border:1.5px solid rgba(255,255,255,.4)}
+.nl-b.on .nl-n{background:var(--red);border-color:var(--red)}
+.nl-t b{display:block;font:800 clamp(1.4rem,2.2vw,1.9rem)/1.1 var(--display);font-variation-settings:var(--d75);letter-spacing:-.02em;padding-top:2px}
+.nl-d{display:none;margin-top:8px;color:#C9D4E3;font-size:1rem;max-width:42ch}
+.nl-b.on .nl-d{display:block}
+.nl-photo{position:relative;border-radius:28px;overflow:hidden;min-height:560px;background:var(--night-2)}
+.nl-photo img{opacity:0;transition:opacity .45s}
+.nl-photo img.on{opacity:1}
+@media (max-width:900px){.nl{grid-template-columns:1fr}.nl-photo{order:-1;min-height:0;aspect-ratio:4/3}.nl-b{padding:13px 2px}}

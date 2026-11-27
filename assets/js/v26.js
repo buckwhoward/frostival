@@ -32,6 +32,13 @@
     rail.addEventListener('scroll', upd, { passive: true }); upd();
   });
 
+  // Your night, in order: tap or hover a step to show its photo
+  $$('[data-nightlist]').forEach(sec => {
+    const bs = $$('.nl-b', sec), ims = $$('.nl-photo img', sec);
+    const go = i => { bs.forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-expanded', k === i); }); ims.forEach((m, k) => { if (k === i) m.loading = 'eager'; m.classList.toggle('on', k === i); }); };
+    bs.forEach((b, i) => { b.addEventListener('click', () => go(i)); b.addEventListener('mouseenter', () => matchMedia('(hover:hover)').matches && go(i)); b.addEventListener('focus', () => go(i)); });
+  });
+
   // Frostival, explained to...
   $$('[data-explain]').forEach(sec => {
     const tabs = sec.querySelector('.ex-tabs'), who = sec.querySelector('.ex-q .who'), p = sec.querySelector('.ex-q p'), im = sec.querySelector('.ex-im img');
