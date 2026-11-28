@@ -381,3 +381,26 @@
 
 .ghero h1{max-width:none}
 .jump{top:var(--jump-top,calc(var(--bar-h,0px) + 74px))}
+
+/* Know before you snow, second layout: three key facts, a plain list, a directions card */
+.kb-key{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:clamp(26px,3.5vw,44px)}
+.kb-key div{background:var(--night);color:var(--cream);border-radius:20px;padding:22px 24px}
+.kb-key span{display:block;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.kb-key b{display:block;font:800 clamp(1.6rem,3vw,2.4rem)/1.05 var(--display);font-variation-settings:var(--d75);margin-top:8px}
+.kb2{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(26px,4vw,56px);align-items:start}
+.kb-rows{margin:0}
+.kb-row{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:16px 0;border-top:1.5px solid rgba(11,22,38,.14)}
+.kb-row:last-child{border-bottom:1.5px solid rgba(11,22,38,.14)}
+.kb-row dt{font:800 1.2rem/1.2 var(--display);font-variation-settings:var(--d75)}
+.kb-row dd{margin:0;color:#3E4A5A;line-height:1.55}
+.kb-row a,.kb-where a:not(.btn){color:var(--red);font-weight:700}
+.kb-where{background:#fff;border-radius:24px;overflow:hidden;position:sticky;top:calc(var(--bar-h,0px) + 150px)}
+.kb-where .im{position:relative;aspect-ratio:16/10}
+.kb-where .tx{padding:22px 22px 24px}
+.kb-where .k{font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.kb-where b{display:block;font:800 1.8rem/1.05 var(--display);font-variation-settings:var(--d75);margin:8px 0 8px}
+.kb-where p{margin:0 0 8px}
+.kb-where .sm{color:#4D5A6B;font-size:.95rem}
+.kb-where .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+@media (max-width:900px){.kb2{grid-template-columns:1fr}.kb-where{position:static;order:-1}.kb-row{grid-template-columns:1fr;gap:4px}}
+@media (max-width:560px){.kb-key{grid-template-columns:1fr}}
