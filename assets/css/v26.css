@@ -405,3 +405,6 @@
 @media (max-width:900px){.kb2{grid-template-columns:1fr}.kb-where{position:static;order:-1}.kb-row{grid-template-columns:1fr;gap:4px}}
 @media (max-width:560px){.kb-key{grid-template-columns:1fr}}
 .mosaic img:last-child{grid-row:span 1}
+
+.joinband{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap}
+.joinband .lede{max-width:52ch}
