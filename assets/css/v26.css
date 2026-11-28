@@ -408,3 +408,24 @@
 
 .joinband{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap}
 .joinband .lede{max-width:52ch}
+
+/* Ticket cards on phones: the shared list once, then four short cards (28 Nov) */
+.tix-inc,.tix-diff{display:none}
+@media (max-width:640px){
+  .tix-inc{display:block;background:#fff;color:var(--ink);border-radius:20px;padding:18px 20px;margin:0 auto 14px;max-width:520px}
+  .tix-inc b{font:800 1.25rem/1.1 var(--display);font-variation-settings:var(--d75)}
+  .tix-inc ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;font-weight:600;font-size:.95rem;line-height:1.35}
+  .tix-inc li{display:flex;gap:10px;align-items:flex-start}
+  .tix-inc svg{width:18px;height:18px;flex:none;color:var(--red);margin-top:2px}
+  #tickets .price-grid{gap:12px}
+  #tickets .price{display:grid;grid-template-columns:1fr auto;column-gap:12px;align-items:end;padding:20px 20px 18px}
+  #tickets .price .ribbon{grid-column:1/-1;grid-row:1;justify-self:start}
+  #tickets .price .who{grid-column:1;grid-row:2}
+  #tickets .price h3{grid-column:1;grid-row:3;font-size:1.7rem}
+  #tickets .price .amt{grid-column:2;grid-row:2/4;margin:0;font-size:2.7rem;align-self:end}
+  #tickets .price ul{display:none}
+  #tickets .price .note{display:none}
+  #tickets .price.vip .note{display:block;grid-column:1/-1;grid-row:4;margin:8px 0 0}
+  #tickets .price .tix-diff{display:block;grid-column:1/-1;grid-row:5;margin:10px 0 0;font-weight:600;font-size:.95rem;line-height:1.4}
+  #tickets .price .btn{grid-column:1/-1;grid-row:6;margin-top:14px}
+}
