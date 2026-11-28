@@ -30,7 +30,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=DM+Sans:opsz,wght@9..40,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css?v=21">
-<link rel="stylesheet" href="assets/css/v26.css?v=3">
+<link rel="stylesheet" href="assets/css/v26.css?v=4">
 
 <link rel="preload" as="image" href="assets/video/hero-poster.jpg?v=5" media="(min-width: 701px)">
 <link rel="preload" as="image" href="assets/video/hero-poster-phone.jpg?v=5" media="(max-width: 700px)">
@@ -354,11 +354,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <!-- DATE NIGHT -->
-  <section class="pad" id="date-night">
-    <div class="wrap two-col">
-      <div class="collage reveal"><div><img class="fill" src="assets/img/26/3409.webp" srcset="assets/img/26/3409-s.webp 820w, assets/img/26/3409.webp 1700w" sizes="(max-width:900px) 70vw, 35vw" alt="A couple in a tunnel of light" loading="lazy"></div><div><img class="fill" src="assets/img/26/3282-s.webp" alt="A couple in the giant wreath" loading="lazy"></div><div><img class="fill" src="assets/img/26/3620-s.webp" alt="A couple at the giant Frostival ornament" loading="lazy"></div></div>
-      <div class="reveal"><span class="eyebrow">Date night</span><h2 style="margin-top:12px;font-variation-settings:var(--d75)">Make it a <span class="hl">date.</span></h2><p class="lede" style="margin-top:16px">Glowing oaks, a fire pit and a slide built for two. Better than dinner again.</p>
-        <ul class="dlist"><li>Walk under the glowing oaks</li><li>Share a fire pit and a s'more</li><li>Race each other down the slide</li><li>A bar for the grown-ups</li></ul><a class="btn" href="#dates">Pick your night</a></div>
+  <section class="pad" id="date-night" data-crew>
+    <div class="wrap">
+      <div class="sec-top reveal">
+        <h2>Who are you <span class="hl">bringing?</span></h2>
+        <div class="rail-ctl"><button type="button" data-dir="-1" aria-label="Previous group"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" data-dir="1" aria-label="Next group"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button></div>
+      </div>
+      <div class="crew-tabs reveal" role="tablist" aria-label="Who are you bringing?"><button type="button" role="tab" id="crew-t0" aria-controls="crew-p0" aria-selected="true">Date night</button><button type="button" role="tab" id="crew-t1" aria-controls="crew-p1" aria-selected="false" tabindex="-1">Family night</button><button type="button" role="tab" id="crew-t2" aria-controls="crew-p2" aria-selected="false" tabindex="-1">Little ones</button><button type="button" role="tab" id="crew-t3" aria-controls="crew-p3" aria-selected="false" tabindex="-1">Grandparents</button><button type="button" role="tab" id="crew-t4" aria-controls="crew-p4" aria-selected="false" tabindex="-1">Friends</button></div>
+      <div class="crew-panels reveal">
+        <div class="crew-p two-col" role="tabpanel" id="crew-p0" aria-labelledby="crew-t0">
+          <div class="collage"><div><img class="fill" src="assets/img/26/3409.webp" alt="A couple in a tunnel of light" loading="lazy"></div><div><img class="fill" src="assets/img/26/3282-s.webp" alt="A couple in the giant wreath" loading="lazy"></div><div><img class="fill" src="assets/img/26/3620-s.webp" alt="A couple at the giant Frostival ornament" loading="lazy"></div></div>
+          <div><span class="eyebrow">Date night</span><h3 class="crew-h">Make it a <span class="hl">date.</span></h3><p class="lede" style="margin-top:14px">Glowing oaks, a fire pit and a slide built for two. Better than dinner again.</p>
+            <ul class="dlist"><li>Walk under the glowing oaks</li><li>Share a fire pit and a s'more</li><li>Race each other down the slide</li><li>A bar for the grown-ups</li></ul><a class="btn" href="#dates">Pick your night</a></div>
+        </div>
+        <div class="crew-p two-col" role="tabpanel" id="crew-p1" aria-labelledby="crew-t1" hidden>
+          <div class="collage"><div><img class="fill" src="assets/img/26/3443.webp" alt="A family in front of the Christmas tractor" loading="lazy"></div><div><img class="fill" src="assets/img/26/3391-s.webp" alt="A family inside the giant ornament" loading="lazy"></div><div><img class="fill" src="assets/img/26/3483-s.webp" alt="A dad and his daughter on the slide" loading="lazy"></div></div>
+          <div><span class="eyebrow">Family night</span><h3 class="crew-h">Bring the whole <span class="hl">crew.</span></h3><p class="lede" style="margin-top:14px">One night covers it: the lights, the slide, the show and a visit with Santa.</p>
+            <ul class="dlist"><li>The Family Pass covers 2 adults and 2 kids</li><li>Kids 3 &amp; under are free</li><li>Free professional photos with Santa</li><li>The Drive-through comes with every ticket</li></ul><a class="btn" href="#dates">Pick your night</a></div>
+        </div>
+        <div class="crew-p two-col" role="tabpanel" id="crew-p2" aria-labelledby="crew-t2" hidden>
+          <div class="collage"><div><img class="fill" src="assets/video/26/santagirl.jpg" alt="A little girl with Santa in Santa's Cottage" loading="lazy"></div><div><img class="fill" src="assets/img/26/3640-s.webp" alt="A boy writing a letter to Santa" loading="lazy"></div><div><img class="fill" src="assets/img/26/3519-s.webp" alt="Kids with a giant snowman" loading="lazy"></div></div>
+          <div><span class="eyebrow">Little ones</span><h3 class="crew-h">Bedtime is <span class="hl">canceled.</span></h3><p class="lede" style="margin-top:14px">Plenty for small people: Santa, a floor that glows when you step on it and real reindeer.</p>
+            <ul class="dlist"><li>Kids 3 &amp; under are free</li><li>Santa's Cottage and Santa's mailbox</li><li>The glowing floor and the singing penguins</li><li>Lights from the car on the way in</li></ul><a class="btn" href="#dates">Pick your night</a></div>
+        </div>
+        <div class="crew-p two-col" role="tabpanel" id="crew-p3" aria-labelledby="crew-t3" hidden>
+          <div class="collage"><div><img class="fill" src="assets/img/26/3446.webp" alt="A family together by the lights" loading="lazy"></div><div><img class="fill" src="assets/img/26/3392-s.webp" alt="A family inside the giant ornament" loading="lazy"></div><div><img class="fill" src="assets/img/26/v-santa.webp" alt="Santa with a guest in Santa's Cottage" loading="lazy"></div></div>
+          <div><span class="eyebrow">Grandparents</span><h3 class="crew-h">Three generations, one good <span class="hl">picture.</span></h3><p class="lede" style="margin-top:14px">The lights start from the car, so everyone sees them. Then find a fire pit while the kids go again.</p>
+            <ul class="dlist"><li>Lights from the car on the way in</li><li>Santa's Cottage, every open night through Dec 24</li><li>Fire pits to sit by</li><li>Parking on the farm, $10 per vehicle</li></ul><a class="btn" href="#dates">Pick your night</a></div>
+        </div>
+        <div class="crew-p two-col" role="tabpanel" id="crew-p4" aria-labelledby="crew-t4" hidden>
+          <div class="collage"><div><img class="fill" src="assets/img/26/3653.webp" alt="Friends at the ice throne photo spot" loading="lazy"></div><div><img class="fill" src="assets/img/26/3539-s.webp" alt="Friends with a glowing reindeer" loading="lazy"></div><div><img class="fill" src="assets/img/26/3565-s.webp" alt="Friends walking into the Happy Holidays tunnel" loading="lazy"></div></div>
+          <div><span class="eyebrow">Friends</span><h3 class="crew-h">Bring your <span class="hl">people.</span></h3><p class="lede" style="margin-top:14px">Somebody has to pick the night. Lights, a 200-foot slide and s'mores by the fire.</p>
+            <ul class="dlist"><li>Race down the 200-foot slide</li><li>Photo spots around every turn</li><li>S'mores and hot chocolate, for purchase</li><li>A bar for the grown-ups</li></ul><a class="btn" href="#dates">Pick your night</a></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -427,6 +456,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="mobile-cta" id="mcta"><a class="btn" href="https://tix.frostivaltexas.com/">Get tickets · Nov 28 – Dec 27</a></div>
 
 <script src="assets/js/site.js?v=19" defer></script>
-<script src="assets/js/v26.js?v=2" defer></script>
+<script src="assets/js/v26.js?v=3" defer></script>
 </body>
 </html>

@@ -54,6 +54,28 @@
     });
   });
 
+  // Who are you bringing: tabs, arrows and swipe
+  $$('[data-crew]').forEach(sec => {
+    const tabs = $$('[role=tab]', sec), panels = $$('[role=tabpanel]', sec);
+    let at = 0;
+    const go = (i, focus) => {
+      at = (i + tabs.length) % tabs.length;
+      tabs.forEach((t, k) => { t.setAttribute('aria-selected', k === at); t.tabIndex = k === at ? 0 : -1; });
+      panels.forEach((p, k) => { p.hidden = k !== at; });
+      tabs[at].scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduce ? 'auto' : 'smooth' });
+      if (focus) tabs[at].focus();
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => go(i));
+      t.addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(at + 1, true); if (e.key === 'ArrowLeft') go(at - 1, true); });
+    });
+    $$('.rail-ctl button', sec).forEach(b => b.addEventListener('click', () => go(at + +b.dataset.dir)));
+    let x0 = null;
+    const box = sec.querySelector('.crew-panels');
+    box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    box.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60) go(at + (dx < 0 ? 1 : -1)); x0 = null; });
+  });
+
   // Guide jump menu: highlight the section in view
   const jump = document.querySelector('.jump');
   if (jump) {
