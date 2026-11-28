@@ -76,6 +76,14 @@
     box.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 60) go(at + (dx < 0 ? 1 : -1)); x0 = null; });
   });
 
+  // Guide jump menu: sit flush under the fixed header (its height changes once you scroll)
+  (() => {
+    const j = document.querySelector('.jump'), nav = document.getElementById('nav');
+    if (!j || !nav) return;
+    const set = () => j.style.setProperty('--jump-top', Math.floor(nav.getBoundingClientRect().bottom) - 1 + 'px');
+    addEventListener('scroll', set, { passive: true }); addEventListener('resize', set); nav.addEventListener('transitionend', set); set();
+  })();
+
   // Guide jump menu: highlight the section in view
   const jump = document.querySelector('.jump');
   if (jump) {

@@ -378,3 +378,6 @@
 .crew-p{animation:crewin .35s ease}
 @keyframes crewin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.crew-p{animation:none}}
+
+.ghero h1{max-width:none}
+.jump{top:var(--jump-top,calc(var(--bar-h,0px) + 74px))}
