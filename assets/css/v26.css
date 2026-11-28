@@ -353,3 +353,17 @@
 .tile .tag.new{background:var(--gold);color:var(--night)}
 .tile h3{font-variation-settings:var(--d75)}
 #night .bento{grid-auto-rows:minmax(250px,auto)}
+
+/* Homepage: the slide in detail */
+.sl26{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,4vw,60px);align-items:center}
+.sl-video{position:relative;aspect-ratio:4/3.4;border-radius:28px;overflow:hidden;background:#7a1512}
+.sl-video .stk{top:16px;right:16px}
+.sl-facts{list-style:none;margin:24px 0 28px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sl-facts li{background:rgba(255,246,232,.12);border-radius:16px;padding:14px 16px}
+.sl-facts b{display:block;font:800 1.35rem/1.1 var(--display);font-variation-settings:var(--d75)}
+.sl-facts span{font-size:.92rem;color:#FFE1D8}
+.sl-faces{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:clamp(24px,3vw,40px)}
+.sl-faces div{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden}
+#santa .ctas{align-items:center;gap:18px}
+@media (max-width:980px){.sl26{grid-template-columns:1fr}.sl-faces{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.sl-facts{grid-template-columns:1fr}}
