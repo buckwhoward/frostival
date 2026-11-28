@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.frostivaltexas.com" }],
+      "destination": "https://frostivaltexas.com/:path*",
+      "permanent": true
+    }
+  ]
+}
