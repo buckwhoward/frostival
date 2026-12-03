@@ -11,6 +11,7 @@
   ];
   const HOURS_BY_DATE = {}; // one-night overrides, e.g. '12-24': { close: '9:00 PM' }
   const SANTA_LAST = '12-24'; // Santa's last night
+  const WEATHER = ['12-03']; // nights closed because of the weather (still counted as season nights)
   const d = (md) => new Date(`${SEASON.year}-${md}T12:00:00`);
   const ranges = SEASON.open.map(([a, b]) => [d(a), d(b)]);
   const first = ranges[0][0], last = ranges.at(-1)[1];
@@ -32,8 +33,9 @@
       if (open) openCount++;
       const monthStart = +dt === +start || n === 1;
       const mo = monthStart ? `<span class="mo">${dt.toLocaleString('en-US', { month: 'short' })}</span>` : '';
-      const cls = open ? `open${+dt === +first ? ' first' : ''}${md(dt) === SANTA_LAST ? ' santa-last' : ''}` : inSeason ? 'closed' : 'off';
-      if (inSeason) cells += `<button type="button" class="d ${cls}${monthStart ? ' has-mo' : ''}" data-md="${md(dt)}" aria-label="${long(dt)}, ${open ? 'open' : 'closed'}${md(dt) === SANTA_LAST ? ', Santa\u2019s last night' : ''}" aria-pressed="false">${mo}<span class="n">${n}</span></button>`;
+      const wx = WEATHER.includes(md(dt));
+      const cls = wx ? 'closed wx-night' : open ? `open${+dt === +first ? ' first' : ''}${md(dt) === SANTA_LAST ? ' santa-last' : ''}` : inSeason ? 'closed' : 'off';
+      if (inSeason) cells += `<button type="button" class="d ${cls}${monthStart ? ' has-mo' : ''}" data-md="${md(dt)}" aria-label="${long(dt)}, ${wx ? 'closed because of the weather' : open ? 'open' : 'closed'}${md(dt) === SANTA_LAST ? ', Santa\u2019s last night' : ''}" aria-pressed="false">${mo}<span class="n">${n}</span></button>`;
       else cells += `<div class="d off${monthStart ? ' has-mo' : ''}" aria-hidden="true">${mo}<span class="n">${n}</span></div>`;
     }
     const fmt = x => x.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
@@ -43,7 +45,7 @@
 
   // ---- Night details: click a day to see hours ----
   const card = document.getElementById('nightCard');
-  function nextOpen(dt) { const x = new Date(dt); for (let i = 0; i < 40; i++) { x.setDate(x.getDate() + 1); if (isOpen(x)) return new Date(x); } return null; }
+  function nextOpen(dt) { const x = new Date(dt); for (let i = 0; i < 40; i++) { x.setDate(x.getDate() + 1); if (isOpen(x) && !WEATHER.includes(md(x))) return new Date(x); } return null; }
   function showNight(mdKey, focus) {
     if (!card) return;
     const dt = d(mdKey), open = isOpen(dt);
@@ -51,7 +53,13 @@
     const h = Object.assign({}, HOURS.find(r => mdKey >= r.from && mdKey <= r.to) || HOURS[0], HOURS_BY_DATE[mdKey] || {});
     const t = x => x.replace(':00 PM', ' PM'), rng = (a, b) => t(a).replace(' PM', '') + ' – ' + t(b);
     const tag = mdKey === SANTA_LAST ? '<span class="nc-tag santa">Last night with Santa</span>' : +dt === +first ? '<span class="nc-tag gold">Opening night</span>' : +dt === +last ? '<span class="nc-tag">Final night</span>' : open ? '<span class="nc-tag">Open</span>' : '<span class="nc-tag shut">Closed</span>';
-    if (open) {
+    if (WEATHER.includes(mdKey)) {
+      const nx = nextOpen(dt);
+      card.innerHTML = `<span class="nc-eyebrow">Your night</span><h3>${long(dt)}</h3><span class="nc-tag">Closed for weather</span>
+        <p class="nc-note">Frostival is closed this night because of the weather. Have tickets for it? Your tickets are safe. Check your email for your options to move them to another night.</p>
+        ${nx ? `<button type="button" class="btn nc-btn ghost" data-go="${md(nx)}">See ${nx.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</button>` : ''}`;
+      const g = card.querySelector('[data-go]'); g && g.addEventListener('click', () => showNight(g.dataset.go, true));
+    } else if (open) {
       card.innerHTML = `<span class="nc-eyebrow">Your night</span><h3>${long(dt)}</h3>${tag}
         <dl class="nc-hours"><div><dt>Open</dt><dd>${rng(h.open, h.close)}</dd></div><div><dt>Entry times</dt><dd>${rng(h.firstSlot, h.lastSlot)}</dd></div><div><dt>VIP arrival</dt><dd>Any time ${rng(h.firstSlot, h.lastSlot)}</dd></div></dl>
         ${mdKey > '12-24' ? '<p class="nc-santa">Santa’s last night was Dec 24, but everything else is on.</p>' : ''}
