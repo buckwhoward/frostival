@@ -448,3 +448,13 @@
 .wx-link{font-weight:700;color:var(--ink);text-underline-offset:3px}
 @media (max-width:640px){.wx-card{padding:22px 20px 24px;border-radius:20px}.wx-band{padding:18px 0 28px}}
 .cal .d.wx-night{outline:2px dashed var(--red);outline-offset:-3px}
+
+/* Tonight notice under the hero (4 Dec): open after the storm, muddy spots */
+.mud-note{background:var(--night);padding:18px 0 26px;position:relative;z-index:4}
+.mud-card{max-width:720px;margin:0 auto;background:var(--cream,#FFF6E6);color:var(--ink);border:2px solid var(--gold);border-radius:22px;padding:20px 26px 22px;text-align:center}
+.mud-tag{display:inline-block;background:var(--night);color:var(--gold);font-weight:800;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:.45em .9em;border-radius:999px}
+.mud-card h2{font-size:clamp(1.6rem,3.6vw,2.2rem);margin:12px 0 8px;color:var(--ink)}
+.mud-card p{margin:0 auto;max-width:34em;font-size:1rem;line-height:1.45}
+.mud-card p+p{margin-top:8px}
+@media (max-width:640px){.mud-card{padding:18px 18px 20px;border-radius:18px}}
+.mud-over .mud-note{display:none}
