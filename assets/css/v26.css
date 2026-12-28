@@ -466,3 +466,13 @@
 @media (max-width:520px){.sale-bar.ty .sb-go{display:none}}
 .wx-band,.mud-note{display:none!important}
 @media (max-width:400px){.sale-bar.ty{font-size:.8rem;gap:.35em;padding:0 10px}.sale-bar.ty strong{font-size:.74rem}}
+
+/* Season thank-you card under the hero (28 Dec) */
+.ty-band{background:var(--night);padding:26px 0 34px;position:relative;z-index:4}
+.ty-card{max-width:820px;margin:0 auto;background:var(--cream,#FFF6E6);color:var(--ink);border-radius:24px;padding:30px 34px 32px;border:3px solid var(--gold);box-shadow:0 30px 60px -30px rgba(0,0,0,.7);text-align:center}
+.ty-tag{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;padding:.45em .9em;border-radius:999px}
+.ty-card h2{font-size:clamp(2rem,4.8vw,3rem);margin:14px 0 12px;color:var(--ink)}
+.ty-card p{margin:0 auto;max-width:38em;font-size:1.05rem;line-height:1.55}
+.ty-card p+p{margin-top:12px}
+.ty-act{margin-top:22px}
+@media (max-width:640px){.ty-card{padding:24px 20px 26px;border-radius:20px}.ty-band{padding:18px 0 28px}.ty-card p{font-size:1rem}}
