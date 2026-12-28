@@ -24,3 +24,5 @@
 .sale-bar.ty .ty-t{font-weight:700}
 .sale-bar.ty .sb-go{background:#fff;color:var(--red)}
 @media (max-width:520px){.sale-bar.ty .sb-go{display:none}}
+.wx-band,.mud-note{display:none!important}
+@media (max-width:400px){.sale-bar.ty{font-size:.8rem;gap:.35em;padding:0 10px}.sale-bar.ty strong{font-size:.74rem}}
