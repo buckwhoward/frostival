@@ -458,3 +458,9 @@
 .mud-card p+p{margin-top:8px}
 @media (max-width:640px){.mud-card{padding:18px 18px 20px;border-radius:18px}}
 .mud-over .mud-note{display:none}
+
+/* Season over (28 Dec): thank-you bar */
+.sale-bar.ty{background:var(--red);color:#fff}
+.sale-bar.ty .ty-t{font-weight:700}
+.sale-bar.ty .sb-go{background:#fff;color:var(--red)}
+@media (max-width:520px){.sale-bar.ty .sb-go{display:none}}

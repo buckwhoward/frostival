@@ -18,3 +18,9 @@
 .wx-link{font-weight:700;color:var(--ink);text-underline-offset:3px}
 @media (max-width:640px){.wx-card{padding:22px 20px 24px;border-radius:20px}.wx-band{padding:18px 0 28px}}
 .cal .d.wx-night{outline:2px dashed var(--red);outline-offset:-3px}
+
+/* Season over (28 Dec): thank-you bar */
+.sale-bar.ty{background:var(--red);color:#fff}
+.sale-bar.ty .ty-t{font-weight:700}
+.sale-bar.ty .sb-go{background:#fff;color:var(--red)}
+@media (max-width:520px){.sale-bar.ty .sb-go{display:none}}

@@ -64,7 +64,7 @@
         <dl class="nc-hours"><div><dt>Open</dt><dd>${rng(h.open, h.close)}</dd></div><div><dt>Entry times</dt><dd>${rng(h.firstSlot, h.lastSlot)}</dd></div><div><dt>VIP arrival</dt><dd>Any time ${rng(h.firstSlot, h.lastSlot)}</dd></div></dl>
         ${mdKey > '12-24' ? '<p class="nc-santa">Santa’s last night was Dec 24, but everything else is on.</p>' : ''}
         <p class="nc-note">Pick an entry time when you book, then stay until close. Prices go up as nights fill, so earlier is better.</p>
-        <a class="btn nc-btn" href="https://tix.frostivaltexas.com/">Get tickets</a>`;
+        <a class="btn nc-btn" href="#join" data-src="night-card">Join the list</a>`;
     } else {
       const nx = nextOpen(dt);
       card.innerHTML = `<span class="nc-eyebrow">Your night</span><h3>${long(dt)}</h3>${tag}
@@ -160,7 +160,7 @@
     setTimeout(() => form.querySelector('#jf-email').focus(), 50);
   };
   const close = () => dlg.close ? dlg.close() : dlg.removeAttribute('open');
-  document.querySelectorAll('[data-join]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); open(a.dataset.src || 'button'); }));
+  document.addEventListener('click', e => { const a = e.target.closest('[data-join], a[href="#join"]'); if (!a) return; e.preventDefault(); open(a.dataset.src || 'button'); });
   dlg.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', close));
   dlg.addEventListener('click', e => { if (e.target === dlg) close(); });
   if (location.hash === '#join') open('link');
@@ -220,7 +220,7 @@
 (() => {
   // Tickets go on sale Thursday, Nov 5, 2026 at 6:00 PM Central (CST, UTC−6)
   const ONSALE = new Date('2026-11-05T18:00:00-06:00');
-  const TICKET_URL = 'https://tix.frostivaltexas.com/';
+  const TICKET_URL = ''; // season over: no ticket links
   const LABEL = 'Tickets on sale<br>Thu, Nov 5 \u00b7 6\u00a0PM';
   const els = [...document.querySelectorAll('[data-countdown]')];
   if (!els.length) return;
